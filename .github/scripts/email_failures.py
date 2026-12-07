@@ -68,7 +68,6 @@ def main():
         "focus_android": ["cpedraza", "flodolo"],
         "focus_ios": ["cpedraza", "flodolo"],
         "fxa_cms": ["bolsson"],
-        "fxa_gettext": ["bolsson"],
         "fxa": ["bolsson"],
         "mac": ["flodolo"],
         "monitor": ["flodolo"],

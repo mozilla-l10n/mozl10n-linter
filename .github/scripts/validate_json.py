@@ -34,7 +34,6 @@ def main():
         "firefox_ios.json": "xliff",
         "focus_android.json": "android",
         "focus_ios.json": "xliff",
-        "fxa_gettext.json": "gettext",
         "fxa.json": "fluent",
         "mac.json": "webextension",
         "monitor.json": "fluent",
